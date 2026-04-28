@@ -22,19 +22,6 @@ Choose one of the following options.
 
    pip install -r requirements.txt
 
-### Option B: conda
-
-1. Create the environment:
-
-   conda create -n climate-challenge python=3.10
-
-2. Activate it:
-
-   conda activate climate-challenge
-
-3. Install dependencies:
-
-   pip install -r requirements.txt
 
 ## Notes
 
